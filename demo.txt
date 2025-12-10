@@ -1,1 +1,1 @@
-combine change from Branch A and Branch C
+combine change from Branch B and Branch C
